@@ -2,3 +2,7 @@
   "name": "email-triage-agent",
   "version": "1.0.0",
   "type": "module",
+  "description": "Triage email exports into priorities, action items, phishing warnings ...",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
