@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`EmailTriageAgent. Welcome to email triage agent! This is a minimal demo. Run npm start for the real CLI.`);
+}
