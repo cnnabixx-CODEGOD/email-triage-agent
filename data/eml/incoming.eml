@@ -1,3 +1,6 @@
 From: sender@example.com
 To: recipient@example.com
 Date: Sun, 27 Dec 2026 12:00:00 +0530
+Subject: Test Email
+
+This is a test email for email-triage-agent.
